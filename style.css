@@ -1,0 +1,300 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0b0f19;
+  color: #f8fafc;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: #38bdf8;
+  margin-bottom: 6px;
+}
+
+header p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background-color: #131c2e;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.header-split {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+h2 {
+  font-size: 1.25rem;
+  color: #e2e8f0;
+}
+
+/* Date picker */
+.date-picker-inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.date-picker-inline input {
+  background: #0b0f19;
+  border: 1px solid #334155;
+  color: #f8fafc;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* Countdown & Metric Displays */
+.countdown-display {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.time-unit {
+  background: #0b0f19;
+  border: 1px solid #1e293b;
+  padding: 14px 8px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.time-unit span {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.time-unit label {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.metric-box {
+  background: #0b0f19;
+  border: 1px solid #1e293b;
+  padding: 14px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.metric-box span {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4ade80;
+}
+
+.metric-box label {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+  width: 100%;
+  height: 20px;
+  background-color: #0b0f19;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #1e293b;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #38bdf8, #4ade80);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #0b0f19;
+  transition: width 0.3s ease;
+}
+
+/* Subject Tabs Bar */
+.subject-tabs-bar {
+  display: flex;
+  background: #131c2e;
+  padding: 6px;
+  border-radius: 12px;
+  gap: 8px;
+  border: 1px solid #1e293b;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  color: #94a3b8;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: #f8fafc;
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.tab-btn.active[data-subject="Physics"] {
+  background: #0284c7;
+  color: #ffffff;
+}
+
+.tab-btn.active[data-subject="Chemistry"] {
+  background: #d97706;
+  color: #ffffff;
+}
+
+.tab-btn.active[data-subject="Mathematics"] {
+  background: #db2777;
+  color: #ffffff;
+}
+
+/* Weightage Sections */
+.weightage-group {
+  margin-bottom: 24px;
+}
+
+.weightage-header {
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge-high { color: #f87171; }
+.badge-mod { color: #facc15; }
+.badge-low { color: #94a3b8; }
+
+/* Chapter Accordion Item */
+.chapter-accordion {
+  background: #0b0f19;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.chapter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.chapter-header:hover {
+  background-color: #111a2e;
+}
+
+.chapter-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chapter-title {
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.chapter-title.completed {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.toggle-arrow {
+  color: #64748b;
+  font-size: 0.8rem;
+  transition: transform 0.2s ease;
+}
+
+.chapter-accordion.open .toggle-arrow {
+  transform: rotate(180deg);
+}
+
+/* Subtopics List */
+.subtopics-list {
+  display: none;
+  background-color: #070a12;
+  padding: 12px 18px 12px 42px;
+  border-top: 1px solid #1e293b;
+  list-style: none;
+}
+
+.chapter-accordion.open .subtopics-list {
+  display: block;
+}
+
+.subtopic-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 0.88rem;
+  color: #cbd5e1;
+}
+
+.subtopic-text.completed {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+input[type="checkbox"] {
+  cursor: pointer;
+  accent-color: #38bdf8;
+  width: 16px;
+  height: 16px;
+}
