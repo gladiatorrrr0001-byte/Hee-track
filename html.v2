@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JEE Main Exam & Syllabus Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>JEE Main Master Tracker</h1>
+    <p>Target countdown, chapter weightage & trend-based subtopic checklists</p>
+  </header>
+
+  <main class="container">
+    <section class="card countdown-section">
+      <div class="header-split">
+        <h2>Exam Countdown</h2>
+        <div class="date-picker-inline">
+          <label for="target-date">Exam Date:</label>
+          <input type="date" id="target-date" />
+        </div>
+      </div>
+
+      <div class="countdown-display">
+        <div class="time-unit"><span id="days">0</span><label>Days</label></div>
+        <div class="time-unit"><span id="hours">0</span><label>Hours</label></div>
+        <div class="time-unit"><span id="minutes">0</span><label>Minutes</label></div>
+        <div class="time-unit"><span id="seconds">0</span><label>Seconds</label></div>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-box">
+          <span id="remaining-chapters">0</span>
+          <label>Chapters Remaining</label>
+        </div>
+        <div class="metric-box">
+          <span id="daily-target">0.0</span>
+          <label>Chapters / Day Required</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="card todo-section">
+      <div class="header-split">
+        <h2>Daily Target & 24-Hour Tasks</h2>
+        <span class="todo-counter" id="todo-summary">0 Active</span>
+      </div>
+
+      <form id="todo-form" class="todo-input-group">
+        <input 
+          type="text" 
+          id="todo-input" 
+          placeholder="Add a specific task (e.g. Solve 30 PYQs of Current Electricity)..." 
+          required 
+        />
+        <select id="todo-priority">
+          <option value="high">Top Priority</option>
+          <option value="medium" selected>Medium Priority</option>
+          <option value="low">Low Priority</option>
+        </select>
+        <button type="submit" class="btn-add">Add Task</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+
+    <section class="card">
+      <div class="header-split">
+        <h2>Overall Completion</h2>
+        <span id="progress-text">0% Completed</span>
+      </div>
+      <div class="progress-bar-container">
+        <div id="progress-bar" class="progress-bar">0%</div>
+      </div>
+    </section>
+
+    <nav class="subject-tabs-bar">
+      <button class="tab-btn active" data-subject="Physics">Physics</button>
+      <button class="tab-btn" data-subject="Chemistry">Chemistry</button>
+      <button class="tab-btn" data-subject="Mathematics">Mathematics</button>
+    </nav>
+
+    <section class="card syllabus-container">
+      <div id="syllabus-view"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
